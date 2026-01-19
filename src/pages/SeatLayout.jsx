@@ -130,7 +130,7 @@ const SeatLayout = () => {
           </div>
         </div>
 
-        <button onClick={() =>navigate('/my-bookings') } className=" flex items-center gap-1 mt-20 px-10 py-3 text-sm bg-primary hover:bg-primary transition rounded-full font-medium cursor-pointer active:scale-95 ">Procedd to Checkout For testing purpose
+        <button onClick={() =>navigate('/my-bookings') } className=" flex items-center gap-1 mt-20 px-10 py-3 text-sm bg-primary hover:bg-primary transition rounded-full font-medium cursor-pointer active:scale-95 ">Procedd to Checkout
         <ArrowRightIcon strokeWidth={3} className="w-4 h-4" /></button>
       </div>
     </div>
@@ -140,3 +140,4 @@ const SeatLayout = () => {
 };
 
 export default SeatLayout;
+
